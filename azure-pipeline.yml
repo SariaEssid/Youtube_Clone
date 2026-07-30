@@ -1,0 +1,8 @@
+trigger:
+  - main
+
+pool:
+  name: 'SEPool'   # self-hosted pool you created
+
+steps:
+  - script: echo "Hello from self-hosted agent"
